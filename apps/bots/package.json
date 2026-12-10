@@ -13,7 +13,7 @@
 		"@rotline/protocol": "workspace:*",
 		"@rotline/sim": "workspace:*",
 		"@rotline/ticket": "workspace:*",
-		"ws": "^8.22.0"
+		"ws": "^8.23.0"
 	},
 	"devDependencies": {
 		"@rotline/biome-config": "workspace:*",
