@@ -21,12 +21,12 @@
 		"@rotline/game-data": "workspace:*",
 		"@rotline/protocol": "workspace:*",
 		"@rotline/sim": "workspace:*",
-		"three": "^0.186.1"
+		"three": "^0.187.0"
 	},
 	"devDependencies": {
 		"@rotline/biome-config": "workspace:*",
 		"@rotline/tsconfig": "workspace:*",
-		"@types/three": "^0.186.0",
+		"@types/three": "^0.187.0",
 		"typescript": "catalog:",
 		"vitest": "catalog:"
 	}

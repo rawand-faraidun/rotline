@@ -16,18 +16,18 @@
 		"test:integration": "node --env-file-if-exists=../../.env ./node_modules/vitest/vitest.mjs run --config vitest.integration.config.ts"
 	},
 	"dependencies": {
-		"@hono/node-server": "^2.1.5",
+		"@hono/node-server": "^2.1.11",
 		"@hono/zod-validator": "^0.9.1",
-		"@prisma/adapter-pg": "^7.10.0",
-		"@prisma/client": "^7.10.0",
+		"@prisma/adapter-pg": "^7.10.1",
+		"@prisma/client": "^7.10.1",
 		"@rotline/auth": "workspace:*",
 		"@rotline/constants": "workspace:*",
 		"@rotline/db": "workspace:*",
 		"@rotline/game-data": "workspace:*",
 		"@rotline/state": "workspace:*",
 		"@rotline/ticket": "workspace:*",
-		"better-auth": "^1.7.8",
-		"hono": "^4.13.13",
+		"better-auth": "^1.7.30",
+		"hono": "^5.0.1",
 		"obscenity": "^0.4.6",
 		"pino": "^10.4.0",
 		"zod": "catalog:"
