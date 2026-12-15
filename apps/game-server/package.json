@@ -18,7 +18,7 @@
 		"@rotline/state": "workspace:*",
 		"@rotline/ticket": "workspace:*",
 		"pino": "^10.4.0",
-		"uWebSockets.js": "github:uNetworking/uWebSockets.js#v20.71.0",
+		"uWebSockets.js": "github:uNetworking/uWebSockets.js#v20.72.0",
 		"zod": "catalog:"
 	},
 	"devDependencies": {
@@ -30,6 +30,6 @@
 		"pino-pretty": "^13.2.0",
 		"typescript": "catalog:",
 		"vitest": "catalog:",
-		"ws": "^8.22.0"
+		"ws": "^8.23.2"
 	}
 }

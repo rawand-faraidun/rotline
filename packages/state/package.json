@@ -9,7 +9,7 @@
 		"test:integration": "node --env-file-if-exists=../../.env ./node_modules/vitest/vitest.mjs run"
 	},
 	"dependencies": {
-		"ioredis": "^6.0.0"
+		"ioredis": "^6.1.1"
 	},
 	"devDependencies": {
 		"@rotline/biome-config": "workspace:*",
