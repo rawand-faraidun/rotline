@@ -18,7 +18,7 @@
 		"@rotline/auth": "workspace:*",
 		"@rotline/db": "workspace:*",
 		"@rotline/state": "workspace:*",
-		"better-auth": "^1.7.8",
+		"better-auth": "^1.7.16",
 		"hono": "^4.13.13",
 		"ioredis": "^6.0.0",
 		"pino": "^10.4.0",

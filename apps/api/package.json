@@ -26,7 +26,7 @@
 		"@rotline/game-data": "workspace:*",
 		"@rotline/state": "workspace:*",
 		"@rotline/ticket": "workspace:*",
-		"better-auth": "^1.7.8",
+		"better-auth": "^1.7.16",
 		"hono": "^4.13.13",
 		"obscenity": "^0.4.6",
 		"pino": "^10.4.0",
