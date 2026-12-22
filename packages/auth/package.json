@@ -9,7 +9,7 @@
 	},
 	"dependencies": {
 		"@rotline/db": "workspace:*",
-		"better-auth": "^1.7.8"
+		"better-auth": "^1.7.16"
 	},
 	"devDependencies": {
 		"@rotline/biome-config": "workspace:*",
