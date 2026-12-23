@@ -27,7 +27,7 @@
 		"@rotline/state": "workspace:*",
 		"@rotline/ticket": "workspace:*",
 		"better-auth": "^1.7.8",
-		"hono": "^4.13.13",
+		"hono": "^4.13.26",
 		"obscenity": "^0.4.6",
 		"pino": "^10.4.0",
 		"zod": "catalog:"
